@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Macros · Calorías y macros sin complicarte</title>
-  <meta name="description" content="Una app Android pequeña y gratuita para contar calorías y macros. Sin cuentas, sin anuncios y sin internet: tus datos se quedan en tu móvil.">
+  <meta name="description" content="Cuenta calorías y macros en Android sin crearte una cuenta ni ver anuncios. Gratis.">
   <meta name="theme-color" content="#1B7F4B">
   <meta property="og:title" content="Macros · Calorías y macros sin complicarte">
-  <meta property="og:description" content="App Android gratuita. Sin cuentas, sin anuncios y sin internet.">
+  <meta property="og:description" content="Cuenta calorías y macros en Android sin crearte una cuenta ni ver anuncios. Gratis.">
   <meta property="og:type" content="website">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -27,7 +27,7 @@
       <a href="#instalar">Instalar</a>
       <a href="#preguntas">Preguntas</a>
     </nav>
-    <a class="boton boton--pequeno" href="https://github.com/mikeloscoz/macros/releases/latest/download/macros.apk" data-descarga>Descargar</a>
+    <a class="boton boton--pequeno" href="#inicio">Descargar</a>
   </div>
 </header>
 
@@ -38,22 +38,14 @@
     <div class="hero__fondo" aria-hidden="true"></div>
     <div class="contenedor hero__grid">
       <div class="hero__texto">
-        <p class="etiqueta aparece"><span class="punto"></span> Gratis · Android · Versión 1.0</p>
-        <h1 class="aparece" style="--retraso:80ms">Tus calorías y macros, <span class="degradado">sin complicarte.</span></h1>
-        <p class="hero__sub aparece" style="--retraso:160ms">
-          Una app pequeña que hice para dejar de apuntar lo que como en una hoja de cálculo.
-          Sin cuentas, sin anuncios y sin internet. Si a ti también te sirve, es tuya.
-        </p>
-        <div class="hero__acciones aparece" style="--retraso:240ms">
-          <a class="boton boton--grande" href="https://github.com/mikeloscoz/macros/releases/latest/download/macros.apk" data-descarga>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
-            Descargar APK
-          </a>
-          <a class="boton boton--fantasma boton--grande" href="#funciones">Ver qué hace</a>
+        <h1 class="aparece">Tus calorías y macros, <span class="degradado">sin complicarte.</span></h1>
+        <div class="hero__acciones aparece" style="--retraso:120ms">
+          <a class="boton boton--grande" href="https://github.com/mikeloscoz/macros/releases/latest/download/macros.apk" data-descarga><svg class="logo-so" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4483-.9993.9993-.9993c.5511 0 .9993.4483.9993.9993.0001.5511-.4482.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4483.9993.9993 0 .5511-.4483.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.2439 13.8533 7.8508 12 7.8508s-3.5902.3931-5.1367 1.0989L4.841 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3435-4.1021-2.6892-7.5743-6.1185-9.4396"/></svg> Descargar</a>
+          <div class="pronto">
+            <button class="boton boton--grande" type="button" disabled aria-label="Descargar para iPhone" aria-describedby="pronto-ios"><svg class="logo-so" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg> Descargar</button>
+            <small id="pronto-ios">Próximamente</small>
+          </div>
         </div>
-        <p class="hero__nota aparece" style="--retraso:320ms" data-nota-dispositivo>
-          3,3 MB · Android 8 o superior
-        </p>
       </div>
 
       <div class="hero__movil aparece" style="--retraso:200ms">
@@ -112,7 +104,7 @@
                 <div class="comida__fila"><div>Leche semidesnatada<small>250 g</small></div><b>115 kcal</b></div>
               </div>
               <div class="app__tarjeta">
-                <div class="comida__cabecera"><b>Comida 2</b><span>612 kcal</span></div>
+                <div class="comida__cabecera"><b>Comida 2</b><span>573 kcal</span></div>
                 <div class="comida__fila"><div>Pechuga de pollo<small>180 g</small></div><b>198 kcal</b></div>
                 <div class="comida__fila"><div>Arroz blanco<small>80 g</small></div><b>285 kcal</b></div>
                 <div class="comida__fila"><div>Aceite de oliva<small>10 g</small></div><b>90 kcal</b></div>
@@ -121,13 +113,6 @@
           </div>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- ============ CINTA ============ -->
-  <section class="cinta" aria-label="Lo básico">
-    <div class="contenedor cinta__lista">
-      <span>Sin cuentas</span><span>Sin anuncios</span><span>Sin internet</span><span>Sin suscripciones</span><span>Código abierto</span>
     </div>
   </section>
 
@@ -143,7 +128,7 @@
         <article class="caja caja--ancha aparece">
           <div class="caja__texto">
             <h3>Tu día de un vistazo</h3>
-            <p>Un anillo con las kcal que te quedan y tres barras para carbohidratos, proteínas y grasas. Hasta cuatro comidas, y cambiar los gramos o borrar un alimento es un toque.</p>
+            <p>Apunta lo que comes y sabrás cuánto te queda para llegar a tu objetivo del día.</p>
           </div>
           <div class="mini-macros" aria-hidden="true">
             <div class="macro" style="--c:var(--carb);--p:69"><div class="macro__fila"><span>Carbohidratos</span><span>Te quedan 54 g</span></div><div class="macro__barra"><i></i></div></div>
@@ -155,7 +140,7 @@
         <article class="caja aparece" style="--retraso:80ms">
           <div class="caja__icono"><svg viewBox="0 0 24 24"><path d="M4 20V10m6 10V4m6 16v-7m4 7H2"/></svg></div>
           <h3>Objetivos que se calculan solos</h3>
-          <p>Con tu peso, tus calorías de mantenimiento y tu objetivo: perder grasa, mantener o ganar masa.</p>
+            <p>Dile tu peso, tus calorías de mantenimiento y qué quieres conseguir. Macros calcula lo que te toca comer cada día.</p>
           <div class="objetivos" aria-hidden="true">
             <span><b>2000</b> kcal</span><span style="--c:var(--carb)"><b>172</b> g C</span><span style="--c:var(--prot)"><b>180</b> g P</span><span style="--c:var(--gras)"><b>66</b> g G</span>
           </div>
@@ -164,30 +149,23 @@
         <article class="caja aparece">
           <div class="caja__icono"><svg viewBox="0 0 24 24"><path d="M3 17l5-5 4 4 8-8m0 0h-5m5 0v5"/></svg></div>
           <h3>Progreso de verdad</h3>
-          <p>Tu peso en una gráfica, la media de kcal frente al objetivo y datos rápidos. Por semana, mes o año.</p>
+            <p>Registra tu peso y comprueba si vas por buen camino.</p>
           <div class="barras" aria-hidden="true">
             <i style="--h:78"></i><i style="--h:92"></i><i style="--h:70"></i><i class="roja" style="--h:104"></i><i style="--h:84"></i><i style="--h:88"></i><i style="--h:66"></i>
             <span class="barras__objetivo"></span>
           </div>
         </article>
 
-        <article class="caja aparece" style="--retraso:80ms">
-          <div class="caja__icono"><svg viewBox="0 0 24 24"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M6 6l2 2m8 8 2 2M6 18l2-2m8-8 2-2"/></svg></div>
-          <h3>Días que no cuentan</h3>
-          <p>¿Comida de trabajo o vacaciones? Márcalo y ese día no estropea tus medias.</p>
-          <div class="interruptor" aria-hidden="true"><span>No contar este día</span><i></i></div>
-        </article>
-
         <article class="caja aparece">
           <div class="caja__icono"><svg viewBox="0 0 24 24"><path d="M12 8v4l3 2m6-2a9 9 0 1 1-3-6.7M21 4v4h-4"/></svg></div>
           <h3>Tu historial, intacto</h3>
-          <p>Si bajas de peso o cambias de objetivo, los días pasados conservan las metas que tenían entonces.</p>
+            <p>Puedes cambiar de objetivo cuando quieras. Los días que ya tenías apuntados se quedan como estaban.</p>
         </article>
 
         <article class="caja aparece" style="--retraso:80ms">
           <div class="caja__icono"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div>
           <h3>Tus alimentos</h3>
-          <p>Viene con unos 80 alimentos de serie. Añade los tuyos o impórtalos desde un CSV.</p>
+            <p>Empiezas con unos 80 alimentos ya guardados y puedes añadir todos los que quieras.</p>
         </article>
       </div>
     </div>
@@ -198,12 +176,11 @@
     <div class="contenedor dividida">
       <div class="dividida__texto aparece">
         <p class="seccion__antetitulo">Progreso</p>
-        <h2>Ve hacia dónde vas, no solo lo que comiste hoy.</h2>
-        <p class="parrafo">La media de cada semana frente a tu objetivo, la evolución de tu peso y cuántos kilos bajas o subes por semana. Las medias solo cuentan los días que has apuntado, así que olvidarte un día no te descuadra nada.</p>
+        <h2>Fija tu objetivo y preocúpate solo de cuadrar cada día.</h2>
+        <p class="parrafo">Apunta lo que comes y pésate de vez en cuando. Macros te enseña si estás cumpliendo con tus calorías y cuánto peso subes o bajas cada semana.</p>
         <ul class="lista-check">
-          <li>Semana, mes o año, y navega a periodos anteriores</li>
-          <li>Barras en rojo solo si te pasaste del objetivo de ese día</li>
-          <li>Historial de pesos que puedes corregir</li>
+          <li>Consulta cualquier semana, mes o año</li>
+          <li>Los días sin apuntar no afectan a tus medias</li>
         </ul>
       </div>
 
@@ -226,7 +203,7 @@
               </div>
               <div class="app__tarjeta">
                 <b class="app__subtitulo">Kcal por día</b>
-                <small class="tenue-app">Objetivo 2000 kcal · media <b>1942</b></small>
+                <small class="tenue-app">Objetivo 2000 kcal · media <b>1817</b></small>
                 <div class="barras barras--app">
                   <i style="--h:86"></i><i style="--h:94"></i><i style="--h:80"></i><i class="roja" style="--h:108"></i><i style="--h:90"></i><i style="--h:96"></i><i style="--h:82"></i>
                   <span class="barras__objetivo"></span>
@@ -249,13 +226,7 @@
           <svg viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
         </div>
         <h2>Tus datos no salen de tu móvil.</h2>
-        <p>La app ni siquiera tiene permiso para usar internet. No hay servidores, ni cuentas, ni analítica. Todo se guarda en el teléfono, y la copia de seguridad la haces tú, en un archivo que guardas donde quieras.</p>
-        <div class="privacidad__datos">
-          <div><b>0</b><span>permisos de red</span></div>
-          <div><b>0</b><span>cuentas</span></div>
-          <div><b>0</b><span>anuncios</span></div>
-          <div><b>100 %</b><span>en tu móvil</span></div>
-        </div>
+        <p>Macros funciona sin conexión, así que nadie más ve lo que comes ni lo que pesas. Tampoco hay que crearse una cuenta ni aguantar anuncios.</p>
       </div>
     </div>
   </section>
@@ -266,29 +237,24 @@
       <div class="seccion__cabecera aparece">
         <p class="seccion__antetitulo">Instalar</p>
         <h2>Tres pasos y listo.</h2>
-        <p class="parrafo">No está en Google Play: es un proyecto personal, así que se instala descargando la APK.</p>
       </div>
       <ol class="pasos">
         <li class="paso aparece">
           <span class="paso__num">1</span>
           <h3>Descárgala</h3>
-          <p>Abre esta página en tu Android y pulsa <b>Descargar APK</b>.</p>
+          <p>Entra en esta página desde tu móvil Android y pulsa <b>Descargar</b>.</p>
         </li>
         <li class="paso aparece" style="--retraso:80ms">
           <span class="paso__num">2</span>
           <h3>Permite la instalación</h3>
-          <p>Android te pedirá permitir instalar apps desde el navegador. Acepta: solo la primera vez.</p>
+          <p>El móvil te preguntará si dejas que el navegador instale apps. Di que sí y sigue adelante.</p>
         </li>
         <li class="paso aparece" style="--retraso:160ms">
           <span class="paso__num">3</span>
           <h3>Ábrela</h3>
-          <p>Pon tu peso, tus calorías de mantenimiento y tu objetivo. Ya está.</p>
+          <p>Te pide cuatro datos para calcular tus objetivos y ya puedes apuntar el desayuno.</p>
         </li>
       </ol>
-      <div class="aviso aparece">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
-        <p>Es normal que el navegador avise de que <i>"este tipo de archivo puede ser dañino"</i>: sale con cualquier app que no venga de Google Play. El código es abierto, puedes revisarlo en <a href="https://github.com/mikeloscoz/macros">GitHub</a>.</p>
-      </div>
     </div>
   </section>
 
@@ -302,23 +268,23 @@
       <div class="faq">
         <details class="aparece">
           <summary>¿Es gratis de verdad?</summary>
-          <p>Sí. Sin versión de pago, sin suscripciones y sin anuncios. La hice para mí y la comparto tal cual.</p>
+          <p>Sí, entera. La hice para dejar de apuntar las comidas en una hoja de cálculo, y ya que estaba hecha me parecía una pena no compartirla.</p>
         </details>
         <details class="aparece">
           <summary>¿Hay versión para iPhone?</summary>
-          <p>No, de momento solo Android (8 o superior).</p>
+          <p>Todavía no. Por ahora hace falta un móvil con Android 8 o posterior.</p>
         </details>
         <details class="aparece">
           <summary>¿Cómo la actualizo?</summary>
-          <p>Descarga la nueva versión desde esta página e instálala encima de la que tienes. No se pierde nada.</p>
+          <p>Vuelves aquí, descargas la versión nueva y la instalas sin borrar la que tienes. Tus comidas y tus pesos seguirán donde estaban.</p>
         </details>
         <details class="aparece">
           <summary>¿Y si cambio de móvil?</summary>
-          <p>En Ajustes, exporta la copia de seguridad (un archivo JSON). Instala la app en el móvil nuevo e importa ese archivo.</p>
+          <p>Antes de cambiar, guarda una copia desde Ajustes y pásala al móvil nuevo. Allí instalas Macros, rellenas los datos que te pide al empezar y recuperas la copia, también desde Ajustes. Lo que hayas puesto al principio se sustituye por lo tuyo de siempre.</p>
         </details>
         <details class="aparece">
           <summary>¿De dónde salen los objetivos?</summary>
-          <p>Calorías: tu mantenimiento −300 para perder grasa, +300 para ganar masa. Proteínas y grasas según tu peso, y los carbohidratos son lo que sobra. Es una guía sencilla, no consejo médico.</p>
+          <p>Tú pones las calorías con las que mantienes el peso. Si quieres perder grasa te quita 300 al día, y si quieres ganar masa te las suma. Las proteínas y las grasas dependen de lo que peses y de si eres hombre o mujer, y lo que sobra va a carbohidratos. Son cálculos orientativos y no sustituyen a un profesional.</p>
         </details>
       </div>
     </div>
@@ -329,20 +295,14 @@
     <div class="contenedor final aparece">
       <img src="favicon.svg" alt="" width="72" height="72" class="final__icono">
       <h2>Pruébala. Si no te convence, se desinstala en un segundo.</h2>
-      <a class="boton boton--grande" href="https://github.com/mikeloscoz/macros/releases/latest/download/macros.apk" data-descarga>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
-        Descargar APK
-      </a>
-      <p class="hero__nota" data-nota-dispositivo>3,3 MB · Android 8 o superior</p>
+      <a class="boton boton--grande" href="https://github.com/mikeloscoz/macros/releases/latest/download/macros.apk" data-descarga><svg class="logo-so" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4483-.9993.9993-.9993c.5511 0 .9993.4483.9993.9993.0001.5511-.4482.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4483.9993.9993 0 .5511-.4483.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.2439 13.8533 7.8508 12 7.8508s-3.5902.3931-5.1367 1.0989L4.841 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3435-4.1021-2.6892-7.5743-6.1185-9.4396"/></svg> Descargar</a>
+      <p class="letra-pequena">Macros no está en Google Play. Por eso, al descargarla, el navegador suele avisar de que el archivo podría ser dañino. Es el aviso habitual con las apps que se instalan desde fuera de la tienda.</p>
     </div>
   </section>
 </main>
 
 <footer class="pie">
-  <div class="contenedor pie__inner">
-    <span>Macros 1.0 · Hecha por Mikel</span>
-    <a href="https://github.com/mikeloscoz/macros">Código en GitHub</a>
-  </div>
+  <div class="contenedor">Macros 1.0</div>
 </footer>
 
 <script src="main.js" defer></script>

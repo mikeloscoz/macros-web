@@ -40,12 +40,4 @@
     contador.textContent = "2000";
     requestAnimationFrame(paso);
   }
-
-  // Fuera de Android: avisar de que se instala en el móvil
-  const esAndroid = /android/i.test(navigator.userAgent);
-  if (!esAndroid) {
-    document.querySelectorAll("[data-nota-dispositivo]").forEach((n) => {
-      n.textContent = "Para Android 8 o superior · abre esta página en tu móvil para instalarla";
-    });
-  }
 })();
